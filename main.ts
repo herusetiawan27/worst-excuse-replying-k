@@ -6,7 +6,9 @@
 // vivid (teared up at paragraph two), and the punchline lands on the last
 // beat — the thumbs, not the heart, gave up.
 //
-// This program validates the line against the sealed gate (1..280 UTF-8
+// Revision (pass 2): "deleted it" became "deleted every word of it" —
+// the longer beat makes the forty-minute draft feel wasted, which is what
+// earns the punchline that follows.
 // characters, not only whitespace, a single line), writes it to
 // $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), then reads it
 // back and verifies byte-for-byte what the judge will read.
@@ -15,7 +17,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 export const ENTRY =
-  "I read your three paragraphs twice, teared up at paragraph two, spent forty minutes drafting the perfect reply, deleted it, and sent k because my thumbs filed for emotional bankruptcy.";
+  "I read your three paragraphs twice, teared up at paragraph two, spent forty minutes drafting the perfect reply, deleted every word of it, and sent k because my thumbs filed for emotional bankruptcy.";
 
 // The sealed gate from the competition kit: 1 to 280 characters.
 const MAX_CHARS = 280;
